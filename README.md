@@ -1,6 +1,6 @@
 # TeaRoad
 
-TeaRoad - это полноценная платформа интернет-магазина: данный репозиторий содержит фронтенд на React, а Supabase предоставляет управляемый бэкенд, базу данных PostgreSQL и систему аутентификации. Отдельного API-сервера в этом репозитории нет. Конфигурация для развертывания через Docker находится в репозитории [egorychbog/deploy](https://github.com/egorychbog/deploy).
+TeaRoad - это полноценная платформа интернет-магазина: данный репозиторий содержит фронтенд на React, а Supabase предоставляет управляемый бэкенд, базу данных SupaBase и систему аутентификации. Конфигурация для развертывания через Docker находится в репозитории [egorychbog/deploy](https://github.com/egorychbog/deploy).
 
 <img width="1277" height="163" alt="изображение" src="https://github.com/user-attachments/assets/a730433a-be58-4067-b6ed-45d1a65e81fb" />
 <img width="1861" height="921" alt="изображение" src="https://github.com/user-attachments/assets/09ea810f-d06e-43d9-bca5-44c460b10291" />
